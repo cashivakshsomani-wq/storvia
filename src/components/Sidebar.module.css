@@ -1,0 +1,102 @@
+.sidebar {
+    width: 256px;
+    background-color: var(--surface);
+    height: 100vh;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid var(--border);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--foreground);
+}
+
+.newButton {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--foreground);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    margin-bottom: 1rem;
+    transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.newButton:hover {
+    background-color: #f1f3f4;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    flex: 1;
+}
+
+.navItem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem 1.5rem;
+    border-radius: 0 24px 24px 0;
+    color: var(--foreground);
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.navItem:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.active {
+    background-color: #e8f0fe;
+    color: var(--primary);
+}
+
+.active:hover {
+    background-color: #e8f0fe;
+}
+
+.storage {
+    padding: 1rem;
+    border-top: 1px solid var(--border);
+}
+
+.storageBar {
+    height: 4px;
+    background-color: #e0e0e0;
+    border-radius: 2px;
+    margin-bottom: 0.5rem;
+    overflow: hidden;
+}
+
+.storageUsed {
+    height: 100%;
+    background-color: var(--primary);
+}
+
+.storageText {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+        /* Hidden on mobile for now, will add hamburger later */
+    }
+}

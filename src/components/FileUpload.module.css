@@ -1,0 +1,57 @@
+.uploadArea {
+    border: 2px dashed var(--border);
+    border-radius: 8px;
+    padding: 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    transition: border-color 0.2s, background-color 0.2s;
+    cursor: pointer;
+}
+
+.uploadArea:hover,
+.dragging {
+    border-color: var(--primary);
+    background-color: #e8f0fe;
+}
+
+.uploadIcon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+}
+
+.uploadText {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.uploadButton {
+    background-color: var(--primary);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.hiddenInput {
+    display: none;
+}
+
+.progressContainer {
+    margin-top: 1rem;
+    text-align: left;
+}
+
+.progressBar {
+    height: 4px;
+    background-color: #e0e0e0;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-top: 0.5rem;
+}
+
+.progressFill {
+    height: 100%;
+    background-color: var(--primary);
+    transition: width 0.2s;
+}
